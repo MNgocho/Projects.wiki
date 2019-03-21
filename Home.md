@@ -1,5 +1,5 @@
 Welcome to the Projects wiki!
-This document consists of regular updated on any  addition to the software files**
+This document consists of regular updates on any  addition to the software files**
 
 ### 03/19/19
 ### Software artifact new functionalities added
